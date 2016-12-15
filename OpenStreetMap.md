@@ -1,0 +1,1 @@
+Use http://geoconverter.hsr.ch to convert OSM files to GPX format.
